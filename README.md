@@ -79,24 +79,6 @@ I'm passionate about software development, artificial intelligence and building 
 ---
 
 
-## 📊 GitHub Statistics
-<div align="center">
-  
-
-<p align="center">
-  <img src="https://placehold.co/900x220/181820/A78BFA?text=GitHub+Statistics+Coming+Soon&font=montserrat" width="90%" />
-</p>
-
-
-<p align="center">
-  <img src="https://placehold.co/900x220/181820/A78BFA?text=Top+Languages+Coming+Soon&font=montserrat" width="90%" />
-</p>
-
-
-</div>
-
----
-
 ## 🤝 Let's Connect
 
 I'm always interested in learning, collaborating and building meaningful projects.
