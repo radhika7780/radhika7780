@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hey there! I'm Radhika 👋
+# Hey there! I'm Radhika 
 
 ### Aspiring Software Engineer | AI & Data Science
 
