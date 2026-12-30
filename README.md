@@ -9,7 +9,8 @@
 
 
 [![GitHub](https://img.shields.io/badge/GitHub-181820?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/radhika7780)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-292936?style=for-the-badge&logo=linkedin&logoColor=A78BFA)](https://www.linkedin.com/in/jessani-radhika27/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-A78BFA?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jessani-radhika27/)
 
 
 </div>
