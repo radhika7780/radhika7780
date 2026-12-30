@@ -102,8 +102,8 @@ I'm passionate about software development, artificial intelligence and building 
 I'm always interested in learning, collaborating and building meaningful projects.
 
 - GitHub: [@radhika7780](https://github.com/radhika7780)
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- Email: YOUR_EMAIL_ADDRESS
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/jessani-radhika27/)
+- Email: jessani.radhika@gmail.com
 
 <div align="center">
 
