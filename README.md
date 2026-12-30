@@ -78,11 +78,15 @@ I'm passionate about software development, artificial intelligence and building 
 
 ---
 
+
 ## 📊 GitHub Statistics
-
 <div align="center">
+  
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=radhika7780&show_icons=true&include_all_commits=true&title_color=A78BFA&text_color=F5F3FF&icon_color=A78BFA&bg_color=181820&border_color=292936" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=radhika7780&layout=compact&langs_count=6&title_color=A78BFA&text_color=F5F3FF&bg_color=181820&border_color=292936" height="180" />
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=radhika7780&show_icons=true&theme=tokyonight&bg_color=181820&title_color=A78BFA&icon_color=A78BFA&text_color=F5F3FF&border_color=292936)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=radhika7780&layout=compact&theme=tokyonight&bg_color=181820&title_color=A78BFA&text_color=F5F3FF&border_color=292936)
 
